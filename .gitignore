@@ -1,0 +1,20 @@
+# Standard Visual Studio / .NET
+[Bb]in/
+[Oo]bj/
+**/out
+*.user
+*.suo
+.vs/
+*.zip
+**/Properties/launchSettings.json
+
+# ASF submodule local state
+ArchiSteamFarm/config
+ArchiSteamFarm/log.txt
+ArchiSteamFarm/debug
+
+# Crowdin CLI secret (if ever used)
+tools/ArchiCrowdin/crowdin_identity.yml
+
+# Source-generated resx designer — do not commit
+*.Designer.cs

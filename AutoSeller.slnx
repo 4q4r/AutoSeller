@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/ArchiSteamFarm/">
+    <Project Path="ArchiSteamFarm/ArchiSteamFarm/ArchiSteamFarm.csproj" />
+  </Folder>
+  <Project Path="AutoSeller/AutoSeller.csproj" />
+</Solution>
